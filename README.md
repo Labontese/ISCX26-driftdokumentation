@@ -6,7 +6,8 @@ Gruppövning i ISCX26, kursen Grundkurs nätverk och systemtjänster, 2026-12-14
 
 | Fil | Vad den är till för |
 |---|---|
-| [policy-driftdokumentation.md](policy-driftdokumentation.md) | Policyn: syfte, struktur, säkerhet och checklista för överlämning |
+| [policy-enkel.md](policy-enkel.md) | Enkel version av policyn, på en sida |
+| [policy-driftdokumentation.md](policy-driftdokumentation.md) | Den fullständiga policyn: syfte, struktur, säkerhet och checklista för överlämning |
 | [driftdokumentation-enkel.md](driftdokumentation-enkel.md) | Enkel version av exemplet, för en snabb överblick |
 | [driftdokumentation-exempel.md](driftdokumentation-exempel.md) | Fullständigt exempel för ett helt företagsnät med brandvägg, DNS, DHCP och filserver |
 | [bilder/natoversikt.drawio](bilder/natoversikt.drawio) | Nätöversikt och brandväggsregler, öppnas i draw.io |
@@ -14,7 +15,7 @@ Gruppövning i ISCX26, kursen Grundkurs nätverk och systemtjänster, 2026-12-14
 | [overlamningar/2026-12-14-labb-dhcp-srv.md](overlamningar/2026-12-14-labb-dhcp-srv.md) | Checklistan ifylld för labbservern |
 | [presentationsstod.md](presentationsstod.md) | Stöd till överlämningsmötet |
 
-Börja med policyn, läs sedan den enkla versionen och använd den fullständiga när du behöver detaljerna.
+Börja med de två enkla versionerna. Använd de fullständiga när du behöver detaljerna.
 
 ## Vad är påhittat och vad är testat?
 
