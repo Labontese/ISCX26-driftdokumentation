@@ -1,0 +1,669 @@
+<mxfile host="drawio">
+  <diagram id="natoversikt" name="Nätöversikt">
+    <mxGraphModel dx="1100" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1110" pageHeight="1010" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="titel" value="&lt;b style=&quot;font-size:20px&quot;&gt;Nätöversikt, Hopp &amp;amp; Studs AB&lt;/b&gt;&lt;br&gt;Påhittat exempel till driftdokumentationen" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="420" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="v20" value="&lt;b&gt;VLAN 20 Klienter&lt;/b&gt;&lt;br&gt;10.20.20.0/24" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;rounded=1;arcSize=3;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=2;align=left;verticalAlign=top;spacingLeft=14;spacingTop=8;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="330" width="230" height="560" as="geometry"/>
+        </mxCell>
+        <mxCell id="v10" value="&lt;b&gt;VLAN 10 Servrar&lt;/b&gt;&lt;br&gt;10.20.10.0/24" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;rounded=1;arcSize=3;fillColor=#f0fdf4;strokeColor=#15803d;strokeWidth=2;align=left;verticalAlign=top;spacingLeft=14;spacingTop=8;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="405" y="330" width="300" height="560" as="geometry"/>
+        </mxCell>
+        <mxCell id="v99" value="&lt;b&gt;VLAN 99 Drift&lt;/b&gt;&lt;br&gt;10.20.99.0/24" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;rounded=1;arcSize=3;fillColor=#faf5ff;strokeColor=#7e22ce;strokeWidth=2;align=left;verticalAlign=top;spacingLeft=14;spacingTop=8;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="840" y="330" width="230" height="560" as="geometry"/>
+        </mxCell>
+        <mxCell id="net" value="&lt;b&gt;Internet&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;ellipse;shape=cloud;fillColor=#f1f5f9;strokeColor=#475569;strokeWidth=1.5;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="480" y="20" width="150" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="fw" value="&lt;b style=&quot;font-size:16px&quot;&gt;HS-FW01&lt;/b&gt;&lt;br&gt;Brandvägg, gateway och DHCP-relä&lt;br&gt;.1 i varje VLAN&lt;br&gt;pfSense CE 2.9.2" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;rounded=1;arcSize=8;fillColor=#ffffff;strokeColor=#b91c1c;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="405" y="144" width="300" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="ns1" value="&lt;b style=&quot;font-size:16px&quot;&gt;HS-NS01&lt;/b&gt;&lt;br&gt;DNS (original) och DHCP&lt;br&gt;10.20.10.11&lt;br&gt;Ubuntu Server 26.04.1 LTS&lt;br&gt;BIND 9.20.24, Kea 3.0.3" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;rounded=1;arcSize=8;fillColor=#ffffff;strokeColor=#475569;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="425" y="392" width="260" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="ns2" value="&lt;b style=&quot;font-size:16px&quot;&gt;HS-NS02&lt;/b&gt;&lt;br&gt;DNS (kopia)&lt;br&gt;10.20.10.12&lt;br&gt;Ubuntu Server 26.04.1 LTS&lt;br&gt;BIND 9.20.24" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;rounded=1;arcSize=8;fillColor=#ffffff;strokeColor=#475569;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="425" y="568" width="260" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="fil" value="&lt;b style=&quot;font-size:16px&quot;&gt;HS-FIL01&lt;/b&gt;&lt;br&gt;Delade mappar och backup&lt;br&gt;10.20.10.20&lt;br&gt;Ubuntu Server 26.04.1 LTS&lt;br&gt;Samba 4.23.6, restic 0.18.1" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;rounded=1;arcSize=8;fillColor=#ffffff;strokeColor=#475569;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="425" y="754" width="260" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="kl" value="&lt;b style=&quot;font-size:16px&quot;&gt;Datorer och skrivare&lt;/b&gt;&lt;br&gt;Får adress via DHCP&lt;br&gt;.100 till .200" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;rounded=1;arcSize=8;fillColor=#ffffff;strokeColor=#475569;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="55" y="392" width="200" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="it" value="&lt;b style=&quot;font-size:16px&quot;&gt;IT-personalens datorer&lt;/b&gt;&lt;br&gt;Fasta adresser&lt;br&gt;Administration" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;rounded=1;arcSize=8;fillColor=#ffffff;strokeColor=#475569;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="855" y="392" width="200" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=0.92;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;strokeColor=#475569;strokeWidth=3;" edge="1" parent="1" source="net" target="fw">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;strokeColor=#475569;strokeWidth=3;" edge="1" parent="1" source="fw" target="v20">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;strokeColor=#475569;strokeWidth=3;" edge="1" parent="1" source="fw" target="v10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;strokeColor=#475569;strokeWidth=3;" edge="1" parent="1" source="fw" target="v99">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.85;exitY=1;exitDx=0;exitDy=0;entryX=0.9038;entryY=0;entryDx=0;entryDy=0;endArrow=block;endFill=1;dashed=1;dashPattern=6 4;strokeColor=#b45309;strokeWidth=2;" edge="1" parent="1" source="fw" target="ns1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="l1" value="DHCP via relä, 67/udp&lt;br&gt;Svaret: regel S1" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="670" y="266" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="t2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.3714;exitDx=0;exitDy=0;entryX=0;entryY=0.3714;entryDx=0;entryDy=0;endArrow=block;endFill=1;dashed=1;dashPattern=6 4;strokeColor=#b45309;strokeWidth=2;" edge="1" parent="1" source="v20" target="v10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="l2" value="&lt;b&gt;K1&lt;/b&gt; DNS, 53&lt;br&gt;&lt;b&gt;K2&lt;/b&gt; DHCP, 67/udp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;align=center;" vertex="1" parent="1">
+          <mxGeometry x="274" y="490" width="128" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="t3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.8607;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;dashed=1;dashPattern=6 4;strokeColor=#b45309;strokeWidth=2;" edge="1" parent="1" source="v20" target="fil">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="l3" value="&lt;b&gt;K3&lt;/b&gt; Delade&lt;br&gt;mappar, 445/tcp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;align=center;" vertex="1" parent="1">
+          <mxGeometry x="274" y="766" width="128" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="t4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.3714;exitDx=0;exitDy=0;entryX=1;entryY=0.3714;entryDx=0;entryDy=0;endArrow=block;endFill=1;dashed=1;dashPattern=6 4;strokeColor=#b45309;strokeWidth=2;" edge="1" parent="1" source="v99" target="v10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="l4" value="&lt;b&gt;D2&lt;/b&gt; SSH, 22/tcp&lt;br&gt;&lt;b&gt;D3&lt;/b&gt; DNS, 53" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;align=center;" vertex="1" parent="1">
+          <mxGeometry x="707" y="490" width="132" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="k1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#15803d;strokeWidth=2;" edge="1" parent="1" source="ns2" target="ns1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="l5" value="Hämtar kopia av zonen&lt;br&gt;53/tcp med TSIG-nyckel" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="500" y="518" width="180" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="t5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.64;exitY=0;exitDx=0;exitDy=0;entryX=0.78;entryY=0.82;entryDx=0;entryDy=0;endArrow=block;endFill=1;dashed=1;dashPattern=6 4;strokeColor=#b45309;strokeWidth=2;edgeStyle=none;" edge="1" parent="1" source="fw" target="net">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="l6" value="&lt;b&gt;K7, S6, D8&lt;/b&gt; Webb och uppdateringar, 80 och 443/tcp&lt;br&gt;&lt;b&gt;S5&lt;/b&gt; DNS, 53, bara från DNS-servrarna" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="92" width="340" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="l7" value="&lt;b&gt;D1&lt;/b&gt; Webbgränssnitt&lt;br&gt;443/tcp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="740" y="200" width="150" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="f0" style="html=1;endArrow=none;strokeColor=#475569;strokeWidth=3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="930" as="sourcePoint"/>
+            <mxPoint x="86" y="930" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ft0" value="Nätkoppling" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="96" y="918" width="100" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="f1" style="html=1;endArrow=block;endFill=1;dashed=1;dashPattern=6 4;strokeColor=#b45309;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="930" as="sourcePoint"/>
+            <mxPoint x="276" y="930" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ft1" value="Trafik som brandväggen släpper igenom" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="286" y="918" width="250" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="f2" style="html=1;endArrow=block;endFill=1;strokeColor=#15803d;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="930" as="sourcePoint"/>
+            <mxPoint x="626" y="930" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ft2" value="DNS-kopiering inom VLAN 10" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="636" y="918" width="200" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="not" value="All trafik mellan näten går genom HS-FW01. K1, S1 och D1 är regelnummer. Alla regler finns på sidan Brandväggsregler." style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="950" width="900" height="24" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="brandvaggsregler" name="Brandväggsregler">
+    <mxGraphModel dx="1100" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1110" pageHeight="1042" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="titel2" value="&lt;b style=&quot;font-size:20px&quot;&gt;Brandväggsregler på HS-FW01, Hopp &amp;amp; Studs AB&lt;/b&gt;&lt;br&gt;pfSense CE 2.9.2. Påhittat exempel. Reglerna läses uppifrån och ned, och den första som stämmer gäller." style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1030" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="hINTERNET" value="&lt;b&gt;Trafik in från Internet (WAN)&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#475569;strokeColor=#475569;fontColor=#ffffff;align=left;spacingLeft=8;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="1030" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="kINTERNETNr" value="&lt;b&gt;Nr&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="118" width="50" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kINTERNETÅtgärd" value="&lt;b&gt;Åtgärd&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="90" y="118" width="85" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kINTERNETFrån" value="&lt;b&gt;Från&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="118" width="150" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kINTERNETTill" value="&lt;b&gt;Till&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="118" width="185" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kINTERNETPort" value="&lt;b&gt;Port&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="118" width="130" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kINTERNETVarför" value="&lt;b&gt;Varför&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="118" width="430" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="W1_0" value="&lt;b&gt;W1&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="142" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="W1_1" value="&lt;b&gt;Blockera&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#b91c1c;" vertex="1" parent="1">
+          <mxGeometry x="90" y="142" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="W1_2" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="142" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="W1_3" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="142" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="W1_4" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="142" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="W1_5" value="Inget är öppet från internet, inte heller fjärråtkomst" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="142" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="hKLIENTER" value="&lt;b&gt;Trafik in från VLAN 20 Klienter&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#2563eb;strokeColor=#2563eb;fontColor=#ffffff;align=left;spacingLeft=8;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="184" width="1030" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="kKLIENTERNr" value="&lt;b&gt;Nr&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="212" width="50" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kKLIENTERÅtgärd" value="&lt;b&gt;Åtgärd&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="90" y="212" width="85" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kKLIENTERFrån" value="&lt;b&gt;Från&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="212" width="150" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kKLIENTERTill" value="&lt;b&gt;Till&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="212" width="185" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kKLIENTERPort" value="&lt;b&gt;Port&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="212" width="130" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kKLIENTERVarför" value="&lt;b&gt;Varför&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="212" width="430" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="K1_0" value="&lt;b&gt;K1&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="236" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K1_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="236" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K1_2" value="Klientnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="236" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K1_3" value="HS-NS01, HS-NS02" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="236" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K1_4" value="53/udp, 53/tcp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="236" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K1_5" value="DNS" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="236" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K2_0" value="&lt;b&gt;K2&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="262" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K2_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="262" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K2_2" value="Klientnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="262" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K2_3" value="HS-NS01" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="262" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K2_4" value="67/udp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="262" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K2_5" value="Förnya en adress. Det går direkt till servern, inte via relä" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="262" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K3_0" value="&lt;b&gt;K3&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="288" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K3_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="288" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K3_2" value="Klientnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="288" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K3_3" value="HS-FIL01" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="288" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K3_4" value="445/tcp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="288" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K3_5" value="Delade mappar" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="288" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K4_0" value="&lt;b&gt;K4&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="314" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K4_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="314" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K4_2" value="Klientnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="314" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K4_3" value="10.20.20.1" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="314" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K4_4" value="123/udp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="314" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K4_5" value="Rätt tid (NTP)" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="314" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K5_0" value="&lt;b&gt;K5&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="340" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K5_1" value="&lt;b&gt;Blockera&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#b91c1c;" vertex="1" parent="1">
+          <mxGeometry x="90" y="340" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K5_2" value="Klientnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="340" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K5_3" value="Brandväggen" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="340" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K5_4" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="340" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K5_5" value="Skyddar brandväggens inloggning" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="340" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K6_0" value="&lt;b&gt;K6&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="366" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K6_1" value="&lt;b&gt;Blockera&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#b91c1c;" vertex="1" parent="1">
+          <mxGeometry x="90" y="366" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K6_2" value="Klientnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="366" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K6_3" value="Interna nät" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="366" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K6_4" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="366" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K6_5" value="Klienter når inte SSH eller driftnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="366" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K7_0" value="&lt;b&gt;K7&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="392" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K7_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="392" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K7_2" value="Klientnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="392" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K7_3" value="Internet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="392" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K7_4" value="80/tcp, 443/tcp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="392" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K7_5" value="Webb" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="392" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K8_0" value="&lt;b&gt;K8&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="418" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K8_1" value="&lt;b&gt;Blockera&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#b91c1c;" vertex="1" parent="1">
+          <mxGeometry x="90" y="418" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K8_2" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="418" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K8_3" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="418" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K8_4" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="418" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="K8_5" value="Allt annat, till exempel DNS-servrar på internet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="418" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="hSERVRAR" value="&lt;b&gt;Trafik in från VLAN 10 Servrar&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#15803d;strokeColor=#15803d;fontColor=#ffffff;align=left;spacingLeft=8;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="460" width="1030" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="kSERVRARNr" value="&lt;b&gt;Nr&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="488" width="50" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kSERVRARÅtgärd" value="&lt;b&gt;Åtgärd&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="90" y="488" width="85" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kSERVRARFrån" value="&lt;b&gt;Från&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="488" width="150" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kSERVRARTill" value="&lt;b&gt;Till&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="488" width="185" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kSERVRARPort" value="&lt;b&gt;Port&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="488" width="130" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kSERVRARVarför" value="&lt;b&gt;Varför&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="488" width="430" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="S1_0" value="&lt;b&gt;S1&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="512" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S1_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="512" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S1_2" value="HS-NS01" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="512" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S1_3" value="10.20.20.1" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="512" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S1_4" value="67/udp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="512" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S1_5" value="DHCP-svar tillbaka till reläet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="512" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S2_0" value="&lt;b&gt;S2&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="538" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S2_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="538" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S2_2" value="Servernätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="538" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S2_3" value="10.20.10.1" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="538" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S2_4" value="123/udp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="538" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S2_5" value="Rätt tid (NTP)" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="538" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S3_0" value="&lt;b&gt;S3&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="564" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S3_1" value="&lt;b&gt;Blockera&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#b91c1c;" vertex="1" parent="1">
+          <mxGeometry x="90" y="564" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S3_2" value="Servernätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="564" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S3_3" value="Brandväggen" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="564" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S3_4" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="564" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S3_5" value="Skyddar brandväggens inloggning" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="564" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S4_0" value="&lt;b&gt;S4&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="590" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S4_1" value="&lt;b&gt;Blockera&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#b91c1c;" vertex="1" parent="1">
+          <mxGeometry x="90" y="590" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S4_2" value="Servernätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="590" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S4_3" value="Interna nät" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="590" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S4_4" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="590" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S4_5" value="En kapad server når inte klienter eller driftnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="590" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S5_0" value="&lt;b&gt;S5&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="616" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S5_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="616" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S5_2" value="HS-NS01, HS-NS02" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="616" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S5_3" value="Internet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="616" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S5_4" value="53/udp, 53/tcp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="616" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S5_5" value="Slå upp namn på internet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="616" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S6_0" value="&lt;b&gt;S6&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="642" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S6_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="642" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S6_2" value="Servernätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="642" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S6_3" value="Internet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="642" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S6_4" value="80/tcp, 443/tcp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="642" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S6_5" value="Uppdateringar och extern backup" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="642" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S7_0" value="&lt;b&gt;S7&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="668" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S7_1" value="&lt;b&gt;Blockera&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#b91c1c;" vertex="1" parent="1">
+          <mxGeometry x="90" y="668" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S7_2" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="668" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S7_3" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="668" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S7_4" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="668" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="S7_5" value="Allt annat" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="668" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="hDRIFT" value="&lt;b&gt;Trafik in från VLAN 99 Drift&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#7e22ce;strokeColor=#7e22ce;fontColor=#ffffff;align=left;spacingLeft=8;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="710" width="1030" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="kDRIFTNr" value="&lt;b&gt;Nr&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="738" width="50" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kDRIFTÅtgärd" value="&lt;b&gt;Åtgärd&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="90" y="738" width="85" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kDRIFTFrån" value="&lt;b&gt;Från&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="738" width="150" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kDRIFTTill" value="&lt;b&gt;Till&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="738" width="185" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kDRIFTPort" value="&lt;b&gt;Port&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="738" width="130" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="kDRIFTVarför" value="&lt;b&gt;Varför&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#e2e8f0;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="738" width="430" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="D1_0" value="&lt;b&gt;D1&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="762" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D1_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="762" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D1_2" value="Driftnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="762" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D1_3" value="10.20.99.1" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="762" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D1_4" value="443/tcp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="762" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D1_5" value="Brandväggens webbgränssnitt" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="762" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D2_0" value="&lt;b&gt;D2&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="788" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D2_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="788" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D2_2" value="Driftnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="788" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D2_3" value="Alla servrar" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="788" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D2_4" value="22/tcp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="788" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D2_5" value="SSH, bara med nyckel" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="788" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D3_0" value="&lt;b&gt;D3&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="814" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D3_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="814" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D3_2" value="Driftnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="814" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D3_3" value="HS-NS01, HS-NS02" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="814" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D3_4" value="53/udp, 53/tcp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="814" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D3_5" value="DNS och morgonkontrollen" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="814" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D4_0" value="&lt;b&gt;D4&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="840" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D4_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="840" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D4_2" value="Driftnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="840" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D4_3" value="Alla servrar, 10.20.99.1" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="840" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D4_4" value="ICMP echo" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="840" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D4_5" value="Ping vid felsökning" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="840" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D5_0" value="&lt;b&gt;D5&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="866" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D5_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="866" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D5_2" value="Driftnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="866" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D5_3" value="10.20.99.1" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="866" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D5_4" value="123/udp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="866" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D5_5" value="Rätt tid (NTP)" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="866" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D6_0" value="&lt;b&gt;D6&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="892" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D6_1" value="&lt;b&gt;Blockera&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#b91c1c;" vertex="1" parent="1">
+          <mxGeometry x="90" y="892" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D6_2" value="Driftnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="892" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D6_3" value="Brandväggen" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="892" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D6_4" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="892" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D6_5" value="Bara D1, D4 och D5 får nå brandväggen" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="892" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D7_0" value="&lt;b&gt;D7&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="918" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D7_1" value="&lt;b&gt;Blockera&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#b91c1c;" vertex="1" parent="1">
+          <mxGeometry x="90" y="918" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D7_2" value="Driftnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="918" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D7_3" value="Interna nät" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="918" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D7_4" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="918" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D7_5" value="Driftnätet når bara det som D2 till D4 tillåter" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="918" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D8_0" value="&lt;b&gt;D8&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="944" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D8_1" value="&lt;b&gt;Tillåt&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="90" y="944" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D8_2" value="Driftnätet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="944" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D8_3" value="Internet" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="944" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D8_4" value="80/tcp, 443/tcp" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="944" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D8_5" value="Webb och nedladdning av verktyg" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="944" width="430" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D9_0" value="&lt;b&gt;D9&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="970" width="50" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D9_1" value="&lt;b&gt;Blockera&lt;/b&gt;" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;fontColor=#b91c1c;" vertex="1" parent="1">
+          <mxGeometry x="90" y="970" width="85" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D9_2" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="175" y="970" width="150" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D9_3" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="325" y="970" width="185" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D9_4" value="Alla" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="970" width="130" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="D9_5" value="Allt annat" style="fontFamily=Helvetica;fontColor=#1f2937;html=1;whiteSpace=wrap;fillColor=#fef2f2;strokeColor=#cbd5e1;align=left;spacingLeft=8;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="970" width="430" height="26" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
