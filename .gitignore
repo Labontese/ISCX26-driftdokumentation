@@ -1,0 +1,12 @@
+# Hemligheter får aldrig ligga i repot
+*.key
+*.pem
+*_rsa
+*_ed25519
+.env
+
+# Backupfiler från servrar och draw.io
+*.tar.gz
+config*.xml
+*.drawio.bkp
+*.drawio.dtmp
