@@ -24,6 +24,7 @@ Policyn gäller alla servrar, nätverk och nätverkstjänster, och både anstäl
 
 - Dokumentationen skrivs i **Markdown** och ligger i ett **privat Git-repo**. Bara den versionen gäller.
 - Varje system har en egen mapp. Ett litet system får ha en enda fil.
+- **Namn:** små bokstäver, bindestreck i stället för mellanslag och inga å, ä eller ö. Datum skrivs ÅÅÅÅ-MM-DD. Exempel: `srv-dns-01/drift.md` och `overlamningar/2026-12-14-srv-dns-01.md`.
 - En ändring lämnas in som en **pull request** och godkänns av en annan person.
 - Dokumentationen uppdateras **samma arbetsdag** som systemet ändras. Vid en akut störning gäller senast nästa arbetsdag.
 - Varje ändring har en beskrivning av hur den ångras.
